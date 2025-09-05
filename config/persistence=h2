@@ -1,0 +1,13 @@
+# Choose persistence: memory | h2
+persistence=memory
+cache.enabled=true
+
+
+# H2 settings (only used if persistence=h2)
+h2.url=jdbc:h2:./taskmaster_db;MODE=PostgreSQL;DATABASE_TO_UPPER=false
+h2.user=sa
+h2.password=
+
+
+# Scheduler interval (seconds)
+scheduler.checkIntervalSeconds=60
